@@ -31,8 +31,7 @@ def calculate_mean(numbers):
     Returns:
         The arithmetic mean.
     """
-    # TODO: Implement this function
-    pass
+    return sum(numbers) / len(numbers)
 
 
 def save_results(results, config, output_path):
